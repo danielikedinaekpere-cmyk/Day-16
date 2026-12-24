@@ -1,0 +1,46 @@
+body {
+  background-color: #60433D;
+  color: #c1a094;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:16px;
+  background-color: #c1a094;
+  grid-template-areas: 
+  "header"
+  "main"
+  "footer";
+}
+
+.gallery img {
+  width:100%;
+  height:200px;
+  object-fit: cover;
+}
+
+.gallery .featured {
+  grid-column: span 2;
+}
+
+header {
+  grid-area: header;
+  background-color: azure;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  grid-area: main;
+  background-color: #c1a094;
+  padding: 20px;
+}
+
+footer {
+  grid-area:footer;
+  background-color: #c1a094;
+  color: black;
+  padding: 20px;
+  text-align: center;
+}
